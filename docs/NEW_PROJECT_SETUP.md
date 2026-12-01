@@ -57,6 +57,8 @@ git switch main
 4. Mời thành viên có quyền repo; không đưa token hoặc transcript cá nhân vào file công khai.
 
 ## 4. Bàn giao cuộc chat mới
+
+Sau khi khởi tạo định danh, giữ các mục trạng thái kỹ thuật chưa biết ở dạng chưa xác minh; không mang giá trị từ template hay dự án trước sang. Kiểm tra Rules §4A trước mỗi đầu việc tiếp tục; thực hiện §5–5B nếu triển khai. Không thay việc kiểm tra HEAD bằng bản bàn giao cũ.
 Chỉ cần tải lên **`PROJECT_CONTEXT.md` từ nhánh `ai-context`**. File này đã có sẵn hướng dẫn AI tự tìm các nguồn khác và ghi rõ khi không truy cập được.
 
 ## 5. Bộ nhớ theo từng tin nhắn trực tiếp qua GitHub
